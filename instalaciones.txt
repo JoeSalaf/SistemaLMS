@@ -1,0 +1,43 @@
+Frontend (React)
+React
+
+React DOM
+
+React Router DOM (ruteo y protección por roles)
+
+Vite (entorno de desarrollo y build)
+
+Axios (consumo de la API)
+
+Tailwind CSS (estilos y diseño responsive)
+
+Lucide-React (iconos)
+
+Backend (Node/Express)
+Express (servidor HTTP y rutas REST)
+
+Prisma y @prisma/client (ORM y acceso a la base de datos)
+
+jsonwebtoken (JWT para autenticación)
+
+bcryptjs (hash de contraseñas)
+
+Multer (subida de archivos)
+
+Cloudinary (SDK para subir y gestionar archivos en la nube)
+
+dotenv (variables de entorno)
+
+Base de datos y entorno
+SQLite en desarrollo (archivo dev.db con Prisma)
+
+PostgreSQL planificado para producción
+
+Prisma Migrate y Prisma Studio (migraciones y visualización de datos)
+
+Herramientas de apoyo
+Node.js y npm (runtime y gestor de paquetes)
+
+Git (control de versiones)
+
+VS Code u otro IDE (desarrollo)
